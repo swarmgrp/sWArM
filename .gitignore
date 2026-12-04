@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+data/
+outputs/
+*.log
+docs/proposal/*.aux
+docs/proposal/*.log
+docs/proposal/*.out
+.cache/
+runs/
+.hf_staging/
+# scratch and build products (not part of the release)
+.old/
+scripts/tmp/
+paper/*.zip
+paper/*.blg
+paper/main.log
+# re-measure on an idle machine before committing (see README)
+results/bench_sim.json

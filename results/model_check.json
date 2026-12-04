@@ -1,0 +1,6 @@
+{
+ "params_M": 2.76,
+ "cnn_M": 0.21,
+ "permutation_diff": 1.1920928955078125e-07,
+ "cpu_ms_team10_5steps": 209.7
+}

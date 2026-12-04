@@ -1,0 +1,24 @@
+world: empty_arena
+frame: world
+units: m
+note: Generado por scripts/world_maps.py. Obstaculos = colision o visual en z [0.04,
+  2.0] m + sin suelo + actores. Poligonos conservadores (envuelven el obstaculo, exceso
+  <= 0.05 m).
+extent: [-2.858, -3.346, 3.292, 2.254]
+obstacles:
+- outer:
+  - [1.717, 0.679]
+  - [1.717, 1.279]
+  - [2.317, 1.279]
+  - [2.317, 0.679]
+  holes: []
+- outer:
+  - [-1.683, -2.371]
+  - [-1.883, -2.121]
+  - [-1.883, -1.971]
+  - [-1.483, -1.621]
+  - [-1.333, -1.621]
+  - [-1.133, -1.821]
+  - [-1.083, -2.021]
+  - [-1.483, -2.371]
+  holes: []
